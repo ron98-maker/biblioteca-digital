@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Biblioteca Digital</h1>
+            <p>Sistema de gerenciamento de acervo literário</p>
+        </header>
+
+        <div class="secao">
+            <h2 id="titulo-formulario">Cadastrar Novo Livro</h2>
+            <form id="formulario-livro">
+                <div class="linha-formulario">
+                    <div class="grupo-formulario">
+                        <label for="titulo-livro">Título *</label>
+                        <input type="text" id="titulo-livro" required placeholder="Digite o título do livro">
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="autor-livro">Autor *</label>
+                        <input type="text" id="autor-livro" required placeholder="Nome do autor">
+                    </div>
+                </div>
+
+                <div class="linha-formulario">
+                    <div class="grupo-formulario">
+                        <label for="isbn-livro">ISBN</label>
+                        <input type="text" id="isbn-livro" placeholder="978-3-16-148410-0">
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="ano-livro">Ano de Publicação</label>
+                        <input type="number" id="ano-livro" placeholder="2024" min="1000" max="2100">
+                    </div>
+                </div>
+
+                <div class="linha-formulario">
+                    <div class="grupo-formulario">
+                        <label for="editora-livro">Editora</label>
+                        <input type="text" id="editora-livro" placeholder="Nome da editora">
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="paginas-livro">Número de Páginas</label>
+                        <input type="number" id="paginas-livro" placeholder="350" min="1">
+                    </div>
+                </div>
+
+                <div class="linha-formulario">
+                    <div class="grupo-formulario">
+                        <label for="genero-livro">Gênero</label>
+                        <select id="genero-livro">
+                            <option value="">Selecione um gênero</option>
+                            <option value="Ficção">Ficção</option>
+                            <option value="Não-ficção">Não-ficção</option>
+                            <option value="Romance">Romance</option>
+                            <option value="Mistério">Mistério</option>
+                            <option value="Fantasia">Fantasia</option>
+                            <option value="Biografia">Biografia</option>
+                            <option value="História">História</option>
+                            <option value="Ciência">Ciência</option>
+                            <option value="Poesia">Poesia</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="idioma-livro">Idioma</label>
+                        <input type="text" id="idioma-livro" placeholder="Português" value="Português">
+                    </div>
+                </div>
+
+                <div class="grupo-formulario completo">
+                    <label for="sinopse-livro">Sinopse</label>
+                    <textarea id="sinopse-livro" placeholder="Breve resumo sobre o livro..."></textarea>
+                </div>
+
+                <div class="acoes-formulario">
+                    <button type="button" class="botao botao-cancelar" id="botao-cancelar">Cancelar</button>
+                    <button type="submit" class="botao botao-primario" id="botao-enviar">Adicionar Livro</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="secao">
+            <div class="cabecalho-biblioteca">
+                <h2>Acervo Cadastrado</h2>
+                <div class="container-busca">
+                    <input type="text" id="campo-busca" placeholder="Buscar livros...">
+                </div>
+            </div>
+
+            <div class="lista-livros" id="lista-livros"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

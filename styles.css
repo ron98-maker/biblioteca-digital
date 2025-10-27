@@ -1,0 +1,293 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: #f8f7f4;
+    color: #2c2c2c;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    background: #2c2c2c;
+    color: #f8f7f4;
+    padding: 30px 40px;
+    margin-bottom: 40px;
+    border-left: 6px solid #8b7355;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 0.95rem;
+    opacity: 0.8;
+    font-style: italic;
+}
+
+.secao {
+    background: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border: 1px solid #e0ddd8;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.secao h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #2c2c2c;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #8b7355;
+}
+
+.linha-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-formulario.completo {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a4a4a;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+
+input, textarea, select {
+    padding: 10px 14px;
+    border: 1px solid #d0ccc7;
+    background: #fafaf9;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #8b7355;
+    background: white;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.acoes-formulario {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+.botao {
+    padding: 10px 24px;
+    border: none;
+    font-size: 0.95rem;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.botao-primario {
+    background: #2c2c2c;
+    color: white;
+    border: 2px solid #2c2c2c;
+}
+
+.botao-primario:hover {
+    background: #1a1a1a;
+}
+
+.botao-cancelar {
+    background: white;
+    color: #666;
+    border: 2px solid #d0ccc7;
+    display: none;
+}
+
+.botao-cancelar:hover {
+    background: #f5f5f5;
+}
+
+.cabecalho-biblioteca {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.cabecalho-biblioteca h2 {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.container-busca {
+    width: 300px;
+}
+
+.container-busca input {
+    width: 100%;
+    padding: 8px 14px;
+}
+
+.lista-livros {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item-livro {
+    border: 1px solid #e0ddd8;
+    padding: 25px;
+    background: #fafaf9;
+    transition: all 0.2s;
+}
+
+.item-livro:hover {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.cabecalho-livro {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 15px;
+}
+
+.titulo-livro {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2c2c2c;
+    margin-bottom: 5px;
+}
+
+.autor-livro {
+    font-size: 1rem;
+    color: #666;
+    font-style: italic;
+}
+
+.acoes-livro {
+    display: flex;
+    gap: 10px;
+}
+
+.botao-editar, .botao-deletar {
+    padding: 6px 16px;
+    font-size: 0.85rem;
+    border: 1px solid;
+}
+
+.botao-editar {
+    background: white;
+    color: #2c2c2c;
+    border-color: #2c2c2c;
+}
+
+.botao-editar:hover {
+    background: #2c2c2c;
+    color: white;
+}
+
+.botao-deletar {
+    background: white;
+    color: #8b4513;
+    border-color: #8b4513;
+}
+
+.botao-deletar:hover {
+    background: #8b4513;
+    color: white;
+}
+
+.detalhes-livro {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 15px 0;
+    padding: 15px;
+    background: white;
+    border-left: 3px solid #8b7355;
+}
+
+.detalhe-livro {
+    font-size: 0.9rem;
+}
+
+.detalhe-livro strong {
+    color: #4a4a4a;
+    font-weight: 600;
+}
+
+.sinopse-livro {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0ddd8;
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.estado-vazio {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
+
+.estado-vazio p {
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .linha-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalho-biblioteca {
+        flex-direction: column;
+        gap: 20px;
+        align-items: stretch;
+    }
+
+    .container-busca {
+        width: 100%;
+    }
+
+    .cabecalho-livro {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .detalhes-livro {
+        grid-template-columns: 1fr;
+    }
+}
